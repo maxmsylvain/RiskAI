@@ -2,6 +2,7 @@
 
 One logical reasoning bot (R) plays against three personality bots on a 16-territory map.  The board is printed after every turn until one player holds all four capitals.
 
+Needs Python 3 and Java 17+. Install py4j with `pip install -r requirements.txt`.
 
 ```
 python risk.py                 # random seed
