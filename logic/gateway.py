@@ -4,7 +4,7 @@ import re
 
 from py4j.java_gateway import GatewayParameters, JavaGateway, launch_gateway
 
-SPECTRA = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "Spectra")
+SPECTRA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "Spectra")
 JAR = os.path.join(SPECTRA, "target", "runner-jar-with-dependencies.jar")
 SNARK_TIME_LIMIT = ["(defparameter *risk-time-limit* 1.0)",
                     "(unless (get 'setup-snark 'risk-original)"
